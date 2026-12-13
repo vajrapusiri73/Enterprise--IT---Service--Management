@@ -1,0 +1,4 @@
+com/itsm/platform/model/Ticket.class
+com/itsm/platform/controller/ItsmController.class
+com/itsm/platform/model/Asset.class
+com/itsm/platform/ItsmPlatformApplication.class
